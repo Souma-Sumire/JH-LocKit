@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+Tools/*.log
+
+# Build Artifacts
+Tools/translated_*.rc
+Tools/*.res
+Tools/jhora_work.exe
+
+# Configuration Files (Local)
+Tools/ResHacker.ini
+Tools/ResourceHacker.ini
+ResHacker.ini
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Installer
+unins000.dat
+unins000.exe

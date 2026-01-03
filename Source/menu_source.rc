@@ -1,0 +1,1338 @@
+﻿103 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&When will lagna change in this chart?",  33076
+    POPUP "&Change birthtime to move lagna to"
+    {
+      MENUITEM "The &previous sign",  33187
+      MENUITEM "The &next sign",  33186
+      MENUITEM SEPARATOR
+      MENUITEM "&Undo the latest change",  33188
+      MENUITEM "&Undo all changes",  33189
+    }
+    MENUITEM "Show &ashtakavarga of this chart",  32827
+    MENUITEM SEPARATOR
+    MENUITEM "&Rasi chakra",  32777
+    POPUP "&Bhava chakra or Chalit chakra"
+    {
+      MENUITEM "Based on rasi (D-1)",  33330
+      MENUITEM "Based on navamsa (D-9)",  33332
+      MENUITEM "Based on hora (D-2)",  33333
+      MENUITEM "Based on drekkana (D-3)",  33334
+      MENUITEM "Based on chaturthamsa (D-4)",  33335
+      MENUITEM "Based on panchamsa (D-5)",  33336
+      MENUITEM "Based on shashthamsa (D-6)",  33337
+      MENUITEM "Based on saptamsa (D-7)",  33339
+      MENUITEM "Based on ashtamsa (D-8)",  33341
+      MENUITEM "Based on dasamsa (D-10)",  33344
+      MENUITEM "Based on rudramsa (D-11)",  33346
+      MENUITEM "Based on dwadasamsa (D-12)",  33348
+      MENUITEM "Based on shodasamsa (D-16)",  33350
+      MENUITEM "Based on vimsamsa (D-20)",  33352
+      MENUITEM "Based on siddhamsa (D-24)",  33354
+      MENUITEM "Based on nakshatramsa (D-27)",  33355
+      MENUITEM "Based on trimsamsa (D-30)",  33356
+      MENUITEM "Based on khavedamsa (D-40)",  33357
+      MENUITEM "Based on akshavedamsa (D-45)",  33358
+      MENUITEM "Based on shashtyamsa (D-60)",  33359
+      MENUITEM "Based on nava-navamsa (D-81)",  33360
+      MENUITEM "Based on ashtottaramsa (D-108)",  33361
+      MENUITEM "Based on dwadasa-dwadasamsa (D-144)",  33362
+      MENUITEM SEPARATOR
+      MENUITEM "Choose reference used for bhava/chalit chakra",  33353
+    }
+    POPUP "Choose navamsa (D-9)"
+    {
+      MENUITEM "Parasara's navamsa",  33237
+      MENUITEM "Parasara navamsa with even sign reversal (Uniform Krishna Mishra navamsa)",  33319
+      MENUITEM "Kalachakra navamsa",  33238
+      MENUITEM "Rangacharya's Krishna mishra navamsa / Nadi Navamsa of Pt Rath (non-uniform)",  33285
+    }
+    MENUITEM SEPARATOR
+    POPUP "Choose hora (D-2)"
+    {
+      MENUITEM "Parasara hora with parivritti && even sign reversal (Uma-Shambhu)",  33258
+      MENUITEM "Traditional Parasara hora (only Cn && Le)",  33152
+      MENUITEM "Jagannatha hora (1st/7th, day/night)",  33151
+      MENUITEM "Parivritti-dwaya (bicyclical) hora",  33156
+      MENUITEM "Samasaptaka hora (rasi and 7th)",  33153
+      MENUITEM "Mandooka hora (rasi and 3rd)",  33154
+      MENUITEM "Kashinatha hora (ownership, day/night)",  33155
+      MENUITEM "Labha Mandooka hora (rasi and 11th)",  33257
+      MENUITEM "Raman hora (1st/11th, day/night)",  33256
+      MENUITEM "Raman hora (SJC modified)",  33261
+      MENUITEM "Niranjan hora (3rd/8th, 2nd/7th, day/night)",  33259
+      MENUITEM "Niranjan hora (SJC modified)",  33260
+    }
+    POPUP "Choose drekkana (D-3)"
+    {
+      MENUITEM "Parasara drekkana with parivritti && even sign reversal (Uma-Shambhu)",  33395
+      MENUITEM "Traditional Parasara drekkana",  33147
+      MENUITEM "Parivritti-traya drekkana",  33144
+      MENUITEM "Somanatha drekkana",  33145
+      MENUITEM "Jagannatha drekkana",  33146
+    }
+    POPUP "Choose chaturthamsa (D-4)"
+    {
+      MENUITEM "Traditional Parasara chaturthamsa",  33180
+      MENUITEM "Parivritti chaturthamsa (cyclical, H-4)",  33176
+    }
+    POPUP "Choose panchamsa (D-5)"
+    {
+      MENUITEM "Standard panchamsa",  33181
+      MENUITEM "Parivritti panchamsa (cyclical, H-5)",  33177
+    }
+    MENUITEM "Shashthamsa (D-6)",  32786
+    POPUP "Choose saptamsa (D-7)"
+    {
+      MENUITEM "Traditional Parasara saptamsa (Even: Start from 7th && go forward)",  33401
+      MENUITEM "Pararsara saptamsa with even sign reversal (Even: Start from 7th && go reverse)",  33402
+      MENUITEM "Pararsara saptamsa with even sign reversal (Even: Go reverse && end in 7th)",  33403
+    }
+    POPUP "Choose ashtamsa (D-8)"
+    {
+      MENUITEM "Continuous/regular ashtamsa",  33182
+      MENUITEM "Dr. Raman's ashtamsa (tattva based)",  33178
+    }
+    POPUP "Choose dasamsa (D-10)"
+    {
+      MENUITEM "Traditional Parasara dasamsa (Even: Start from 9th && go forward)",  33263
+      MENUITEM "Pararsara dasamsa with even sign reversal (Even: Start from 9th && go reverse)",  33398
+      MENUITEM "Pararsara dasamsa with even sign reversal (Even: Go reverse && end in 9th)",  33399
+      MENUITEM "Pararsara dasamsa with even sign reversal (Even: Start from reverse 9th && go reverse)",  33400
+      MENUITEM "Parivritti dasamsa (Ojha)",  33264
+    }
+    POPUP "Choose D-11"
+    {
+      MENUITEM "Rudramsa (regular, Pt. Rath)",  33183
+      MENUITEM "Ekadasamsa (anti-zodiacal, Dr. Raman)",  33179
+    }
+    POPUP "Choose dwadasamsa (D-12)"
+    {
+      MENUITEM "Traditional Parasara dwadasamsa",  33411
+      MENUITEM "Parasara dwadasamsa with even sign reversal",  33412
+    }
+    POPUP "Choose shodasamsa (D-16)"
+    {
+      MENUITEM "Traditional Parasara shodasamsa",  33407
+      MENUITEM "Parasara shodasamsa with even sign reversal",  33408
+    }
+    POPUP "Choose vimsamsa (D-20)"
+    {
+      MENUITEM "Traditional Parasara vimsamsa",  33413
+      MENUITEM "Parasara vimsamsa with even sign reversal",  33414
+    }
+    POPUP "Choose siddhamsa (D-24)"
+    {
+      MENUITEM "Parasara siddhamsa with even sign reversal (Odd Le->Cn, Even Cn->Le)",  33396
+      MENUITEM "Traditional Parasara siddhamsa (Odd Le->Cn, Even Cn->Ge)",  33397
+      MENUITEM "Parasara siddhamsa with even sign double reversal (Odd Le->Cn, Even Le->Cn)",  33409
+    }
+    POPUP "Choose nakshatramsa (D-27)"
+    {
+      MENUITEM "Traditional Parasara nakshatramsa",  33415
+      MENUITEM "Parasara nakshatramsa with even sign reversal",  33416
+    }
+    POPUP "Choose trimsamsa (D-30)"
+    {
+      MENUITEM "Parasara trimsamsa",  33150
+      MENUITEM "Parivritti (cyclical) trimsamsa",  33149
+      MENUITEM "Shashtyamsa like trimsamsa",  33148
+    }
+    POPUP "Higher divisions"
+    {
+      MENUITEM "Khavedamsa (D-40)",  32797
+      MENUITEM "Akshavedamsa (D-45)",  32798
+      POPUP "Choose shashtyamsa (D-60)"
+      {
+        MENUITEM "Traditional Parasara shashtyamsa (from sign)",  33405
+        MENUITEM "Parasara shashtyamsa (from Aries)",  33417
+        MENUITEM "Parasara shashtyamsa with even sign reversal (from sign)",  33406
+        MENUITEM "Parasara shashtyamsa with even sign reversal (from Aries)",  33410
+      }
+      MENUITEM SEPARATOR
+      POPUP "Choose nava-navmsa (D-81)"
+      {
+        MENUITEM "Parasara's nava-navamsa",  33240
+        MENUITEM "Kalachakra nava-navamsa",  33241
+      }
+      MENUITEM "Ashtottaramsa (D-108)",  32800
+      MENUITEM "Dwadasamsa-Dwadasamsa (D-144)",  33063
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "&Custom divisional chart for research (cyclical or non-cyclical D-n)",  33375
+    MENUITEM "&Sub-divisional chart for research (D-mxn, i.e. D-n of D-m)",  33368
+    MENUITEM SEPARATOR
+    MENUITEM "&When will this planet change sign in this chart?",  33160
+    MENUITEM "Planets in &marana karaka sthana",  33113
+    POPUP "R&elationships"
+    {
+      MENUITEM "&Permanent relationships of this planet",  32944
+      MENUITEM "&Temporary relationships of this planet",  32945
+      MENUITEM "&Compound relationships of this planet",  32946
+      MENUITEM SEPARATOR
+      MENUITEM "P&achakadi relationships of this planet",  33109
+      MENUITEM SEPARATOR
+      MENUITEM "&Pachakadi relationships of this rasi",  33110
+    }
+    POPUP "&Highlight rasi(s)"
+    {
+      MENUITEM "having &argala on this rasi",  32811
+      MENUITEM "having &virodhargala on this rasi",  32812
+      MENUITEM SEPARATOR
+      MENUITEM "&aspected by this planet (graha drishti)",  32808
+      MENUITEM "aspected by this planet (&rasi drishti)",  32819
+      MENUITEM "aspected by this rasi (&rasi drishti)",  32809
+      MENUITEM SEPARATOR
+      MENUITEM "&owned by this planet",  32810
+      MENUITEM "which is &moolatrikona of this planet",  32815
+      MENUITEM "where this planet is &exalted",  32816
+      MENUITEM "where this planet is &debilitated",  32817
+    }
+    MENUITEM "&Aspect table with relationships",  33387
+    MENUITEM SEPARATOR
+    POPUP "&Copy chart"
+    {
+      MENUITEM "as &text to clipboard (current chart style)",  32985
+      MENUITEM "as text to clipboard (south-north-east styles)",  32992
+      MENUITEM SEPARATOR
+      MENUITEM "as &bitmap (as it is on the screen now)",  32986
+      MENUITEM "as bitmap (south-north styles)",  32987
+      MENUITEM "as bitmap (Rasi-Navamsa)",  33284
+      MENUITEM SEPARATOR
+      MENUITEM "as a 300 dpi &bitmap (as it is on the screen now)",  33041
+      MENUITEM "as a 300 dpi bitmap for books (south-north styles)",  33042
+      MENUITEM "as a 300 dpi bitmap for books (&Rasi-Navamsa)",  33283
+    }
+    MENUITEM SEPARATOR
+    POPUP "Choose a view (which bodies to show)"
+    {
+      MENUITEM "Standard view",  32803
+      MENUITEM "Standard view with graha arudhas",  33211
+      MENUITEM "&Upagraha view",  32805
+      MENUITEM "&Graha arudha view",  32806
+      MENUITEM "&Dual graha arudha view",  33081
+      MENUITEM "&Chandra arudha view (from Moon)",  33107
+      MENUITEM "&Surya arudha view (from Sun)",  33108
+      MENUITEM "&Varnada view",  32807
+      MENUITEM "&Chara Karaka view",  32894
+      MENUITEM "&Special lagna view",  33052
+      MENUITEM SEPARATOR
+      POPUP "Optional bodies in standard view"
+      {
+        MENUITEM "Nodes (Rahu and Ketu)",  33053
+        MENUITEM "Uranus, Neptune and Pluto",  33054
+        MENUITEM "Arudha Lagna",  33055
+        MENUITEM "Other Arudhas",  33056
+        MENUITEM "Hora Lagna",  33057
+        MENUITEM "Ghati Lagna (Ghatika Lagna)",  33058
+        MENUITEM "Sree Lagna",  33059
+        MENUITEM "Bhrigu Bindu",  33268
+        MENUITEM "Pranapada Lagna",  33270
+        MENUITEM "Maandi",  33060
+        MENUITEM "Gulika",  33061
+      }
+    }
+    POPUP "&Chart display mode"
+    {
+      MENUITEM "&Automatic (Natal, Tajaka etc)",  32801
+      MENUITEM "&Natal chart only",  32802
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "Packed chart mode (more charts)",  33287
+    MENUITEM SEPARATOR
+    MENUITEM "Show chart based on &signs",  33293
+    MENUITEM "Show chart based on &houses from this planet",  33294
+  }
+}
+
+105 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Select &bodies to be shown",  32821
+    MENUITEM SEPARATOR
+    MENUITEM "&Longitudes && Basic Info",  32822
+    MENUITEM "&Choose the divisional chart for longitudes",  33242
+    MENUITEM SEPARATOR
+    MENUITEM "Planetary Aspect &Evaluation",  33296
+    MENUITEM "&Options for Planetary Aspect Evaluation",  33297
+    MENUITEM SEPARATOR
+    MENUITEM "Latitudes, speeds etc (c&o-ordinates)",  33071
+    MENUITEM "&All Divisional Longitudes",  33265
+    MENUITEM "&Rasis occupied in all vargas",  32823
+    MENUITEM "Na&va Taras (from Moon)",  32902
+    MENUITEM "Na&va Taras (from lagna)",  33197
+    MENUITEM "Special Taras/&Nakshatras (from Moon)",  32903
+    MENUITEM "Special Taras/&Nakshatras (from lagna)",  33198
+    MENUITEM "Nakshatra &Aspects && Latta",  32824
+    MENUITEM "&Yogi, Sahayogi and Avayogi Planets",  33286
+    MENUITEM "&Pushkaramsas and Pushkara Bhagas",  33393
+    MENUITEM "Special &Tithis",  32893
+    MENUITEM "&Chara Karakas",  32825
+    MENUITEM "C&ombustion",  33167
+    MENUITEM "Graha &Yuddha (planetary war)",  33168
+    MENUITEM "Bra&hma, Rudra, Maheswara",  33039
+    MENUITEM "Distances from &Mrityu Bhaga",  33072
+    MENUITEM "Planetary &drekkanas (ayudha drekkana etc)",  33158
+    MENUITEM "Lords of &64th navamsa and 22nd drekkana",  33159
+    MENUITEM "&Sahamas (sahams)",  32901
+    MENUITEM SEPARATOR
+    MENUITEM "Natal Longitudes",  33115
+    MENUITEM "Natal Sahamas (sahams)",  33116
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  32975
+  }
+}
+
+106 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Show AV of this &divisional chart",  32840
+    MENUITEM "Use &natal chart or derived chart (Tajaka/TP)?",  33117
+    MENUITEM "&Highlight the rasi containing planet",  32839
+    MENUITEM "H&ighlight rasis occupied in this divisional chart",  32841
+    MENUITEM SEPARATOR
+    MENUITEM "Recompute taking another sign as &lagna",  32973
+    MENUITEM "&Go back to the actual lagna",  33097
+    MENUITEM SEPARATOR
+    MENUITEM "Show &BAVs and SAV",  32829
+    MENUITEM "Show &SoAV - sodhita (reduced) ashtakavargas",  32830
+    MENUITEM SEPARATOR
+    MENUITEM "Show PAV of &Sun",  32831
+    MENUITEM "Show PAV of &Moon",  32832
+    MENUITEM "Show PAV of M&ars",  32833
+    MENUITEM "Show PAV of M&ercury",  32834
+    MENUITEM "Show PAV of &Jupiter",  32835
+    MENUITEM "Show PAV of &Venus",  32836
+    MENUITEM "Show PAV of Sa&turn",  32837
+    MENUITEM "Show PAV of &Lagna",  32838
+    MENUITEM SEPARATOR
+    MENUITEM "Show s&odhya pindas",  32842
+    MENUITEM "Show &nakshatras && rasis from sodhya pindas",  32843
+  }
+}
+
+108 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Entry chart of this period",  32892
+    MENUITEM "&Locate an event",  33125
+    MENUITEM "&Shift dasa dates",  33196
+    MENUITEM "&Dasa-Transit Correlation",  33269
+    MENUITEM SEPARATOR
+    POPUP "Definition of &year in dasas"
+    {
+      MENUITEM "&Mean tropical solar year (365.24219 days)",  32882
+      MENUITEM "&True tropical solar year (Sun traversing 360 deg tropically)",  33419
+      MENUITEM SEPARATOR
+      MENUITEM "&Mean sidereal solar year (365.256364 days)",  33418
+      MENUITEM "&True sidereal solar year (Sun traversing 360 deg sidereally)",  32885
+      MENUITEM SEPARATOR
+      MENUITEM "&Savana year (360 days)",  32883
+      MENUITEM "Year with 360 &tithis",  32886
+      MENUITEM SEPARATOR
+      MENUITEM "&User defined year (n days)",  32884
+    }
+    POPUP "Preferences related to dasas"
+    {
+      MENUITEM "Dasa seed settings for &Tajaka",  33019
+      MENUITEM "Use dasa sesham in compressed mundane dasas",  33043
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "Use Tribhagi variation",  32971
+    MENUITEM SEPARATOR
+    MENUITEM "&Vimsottari dasa",  32846
+    MENUITEM "&Ashtottari dasa",  32854
+    MENUITEM "&Kalachakra dasa",  32847
+    MENUITEM "&Yogini dasa",  32848
+    MENUITEM SEPARATOR
+    MENUITEM "&Dwisaptati sama dasa",  32855
+    MENUITEM "Shat&trimsa sama dasa",  32856
+    MENUITEM "D&wadasottari dasa",  32857
+    MENUITEM "C&haturaseeti sama dasa",  32858
+    MENUITEM "&Sataabdika dasa",  32859
+    MENUITEM "S&hodasottari dasa",  32860
+    MENUITEM "&Panchottari dasa",  32861
+    MENUITEM "Shashti&hayani dasa",  32862
+    MENUITEM "Saptarshi &nakshatra dasa (Pt Rath)",  33329
+    MENUITEM SEPARATOR
+    MENUITEM "Vimsottari seed strength comparison &help",  33130
+    MENUITEM "&Copy to clipboard",  32972
+    MENUITEM "&Copy to clipboard (only dates)",  33236
+    MENUITEM "Print this &window",  32991
+    MENUITEM "Sum of &longitudes of planets upto this level",  33389
+  }
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Entry chart of this period",  32892
+    MENUITEM "&Locate an event",  33125
+    MENUITEM "&Shift dasa dates",  33196
+    MENUITEM "&Dasa-Transit Correlation",  33269
+    MENUITEM SEPARATOR
+    POPUP "Definition of &year in dasas"
+    {
+      MENUITEM "&Mean tropical solar year (365.24219 days)",  32882
+      MENUITEM "&True tropical solar year (Sun traversing 360 deg tropically)",  33419
+      MENUITEM SEPARATOR
+      MENUITEM "&Mean sidereal solar year (365.256364 days)",  33418
+      MENUITEM "&True sidereal solar year (Sun traversing 360 deg sidereally)",  32885
+      MENUITEM SEPARATOR
+      MENUITEM "&Savana year (360 days)",  32883
+      MENUITEM "Year with 360 &tithis",  32886
+      MENUITEM SEPARATOR
+      MENUITEM "&User defined year (n days)",  32884
+    }
+    POPUP "Preferences related to dasas"
+    {
+      MENUITEM "Dasa seed settings for &Tajaka",  33019
+      MENUITEM "Use dasa sesham in compressed mundane dasas",  33043
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "&Narayana dasa (rasi && vargas)",  32849
+    MENUITEM "&Lagnamsaka dasa",  33201
+    MENUITEM "&Padanaathaamsa dasa",  33202
+    MENUITEM "&Sudasa",  32850
+    MENUITEM "&Drigdasa",  32851
+    MENUITEM "&Lagna Kendradi Rasi dasa",  32868
+    MENUITEM "&AK Kendradi Rasi dasa",  32869
+    MENUITEM "&Trikona dasa",  32870
+    MENUITEM "C&hara dasa (Parasara)",  32871
+    MENUITEM "C&hara dasa (K.N. Rao)",  33024
+    MENUITEM "C&hara dasa (Rangacharya)",  33165
+    MENUITEM "&Yogardha dasa",  32872
+    MENUITEM "&Paryaaya dasas (3 types)",  32873
+    MENUITEM SEPARATOR
+    MENUITEM "&Shoola dasa (of all houses)",  32876
+    MENUITEM "N&iryaana shoola dasa",  32877
+    MENUITEM "&Brahma dasa",  32878
+    MENUITEM "&Sthira dasa",  32879
+    MENUITEM "&Mandooka dasa of D-11 (Rath)",  32880
+    MENUITEM "&Mandooka dasa (K.N. Rao)",  33251
+    MENUITEM "Na&vamsa dasa",  32881
+    MENUITEM "&Varnada dasa",  32867
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  32972
+    MENUITEM "&Copy to clipboard (only dates)",  33236
+    MENUITEM "Print this &window",  32991
+  }
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Entry chart of this period",  32892
+    MENUITEM "&Locate an event",  33125
+    MENUITEM "&Shift dasa dates",  33196
+    MENUITEM "&Dasa-Transit Correlation",  33269
+    MENUITEM SEPARATOR
+    POPUP "Definition of &year in dasas"
+    {
+      MENUITEM "&Mean tropical solar year (365.24219 days)",  32882
+      MENUITEM "&True tropical solar year (Sun traversing 360 deg tropically)",  33419
+      MENUITEM SEPARATOR
+      MENUITEM "&Mean sidereal solar year (365.256364 days)",  33418
+      MENUITEM "&True sidereal solar year (Sun traversing 360 deg sidereally)",  32885
+      MENUITEM SEPARATOR
+      MENUITEM "&Savana year (360 days)",  32883
+      MENUITEM "Year with 360 &tithis",  32886
+      MENUITEM SEPARATOR
+      MENUITEM "&User defined year (n days)",  32884
+    }
+    POPUP "Preferences related to dasas"
+    {
+      MENUITEM "Dasa seed settings for &Tajaka",  33019
+      MENUITEM "Use dasa sesham in compressed mundane dasas",  33043
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "&Moola dasa",  32853
+    MENUITEM "&Naisargika dasa",  33164
+    MENUITEM "&Tara dasa",  33106
+    MENUITEM "&Kaala dasa",  33266
+    MENUITEM "&Chakra dasa",  33288
+    MENUITEM "&AK Kendradi Graha dasa",  32864
+    MENUITEM SEPARATOR
+    MENUITEM "&Patyayini dasa",  32852
+    MENUITEM "&Sudarsana Chakra dasa",  33128
+    MENUITEM "&Buddhi gati dasa (Agni purana)",  33235
+    MENUITEM "&Rasi-Bhukta Vimsottari (RBV) dasa",  32863
+    MENUITEM "&Karaka dasa",  33267
+    MENUITEM SEPARATOR
+    MENUITEM "&Tithi Ashtottari dasa",  32865
+    MENUITEM "Yoga &Vimsottari dasa",  33203
+    MENUITEM "&Karana Chaturaseeti sama dasa",  33204
+    MENUITEM "Tithi &Yogini dasa",  32866
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  32972
+    MENUITEM "&Copy to clipboard (only dates)",  33236
+    MENUITEM "Print this &window",  32991
+  }
+}
+
+109 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Highlight vedhas, aspects and lattas on this star (if any)",  33253
+    MENUITEM SEPARATOR
+    MENUITEM "Highlight aspects (vedhas) &FROM this star",  32961
+    MENUITEM "Highlight aspects (vedhas) &ON this box",  32963
+    MENUITEM "Highlight fixed &graha drishti on this star (if any)",  33249
+    MENUITEM "Highlight &lattas on this star (if any)",  33250
+    MENUITEM SEPARATOR
+    MENUITEM "Set a special &nakshatra (natal) as a special point",  32964
+    MENUITEM "Set a natal &tara as a special point (nava-tara scheme)",  32965
+    MENUITEM "Set a special &tithi (natal) as a special point",  32966
+    MENUITEM "Set a &house in natal chart as a special point",  32967
+    MENUITEM "Set the natal nakshatra of a planet as a special point",  33243
+    MENUITEM SEPARATOR
+    MENUITEM "Set this box as a &special point",  32960
+    MENUITEM "Set a special &nakshatra from here as a special point",  33023
+    MENUITEM "Set a &tara from here as a special point",  33022
+    MENUITEM SEPARATOR
+    MENUITEM "&Reset this special point box",  32962
+    MENUITEM "Reset &all special points",  32959
+    MENUITEM SEPARATOR
+    MENUITEM "&Divisional chart used for transit positions",  33244
+    MENUITEM "View transits on this date",  32968
+  }
+}
+
+110 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Copy to clipboard",  32974
+  }
+}
+
+128 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&File"
+  {
+    MENUITEM "&New\tCtrl+N",  57600
+    MENUITEM "&Open...\tCtrl+O",  57601
+    MENUITEM "&Save\tCtrl+S",  57603
+    MENUITEM "Save &As...",  57604
+    MENUITEM SEPARATOR
+    MENUITEM "&Print...\tCtrl+P",  57607
+    MENUITEM "Print Pre&view",  57609
+    MENUITEM "P&rint Setup...",  57606
+    MENUITEM SEPARATOR
+    MENUITEM "&Import preferences (.ini file)",  33338
+    MENUITEM "&Export preferences (.ini file)",  33340
+    MENUITEM SEPARATOR
+    MENUITEM "&Email chart to someone who has this software",  57612
+    MENUITEM SEPARATOR
+    MENUITEM "Recent File",  57616,  GRAYED
+    MENUITEM SEPARATOR
+    MENUITEM "E&xit",  57665
+  }
+  POPUP "&Edit"
+  {
+    MENUITEM "Birth&data\tCtrl+D",  32776
+    MENUITEM "Change time&zone",  33200
+    MENUITEM "&User defined special point",  33199
+    MENUITEM "Planetary &Special Lagnas (research)",  33252
+    MENUITEM SEPARATOR
+    MENUITEM "Chart &notes (in notepad)",  32988
+    MENUITEM SEPARATOR
+    MENUITEM "Copy &basic calculations",  32982
+    MENUITEM "Copy &complete calculations\tCtrl+C",  32983
+  }
+  POPUP "&Modes"
+  {
+    MENUITEM "Reset to &Natal Mode",  32772
+    MENUITEM SEPARATOR
+    MENUITEM "Go to &Tajaka Mode Screen",  32774
+    MENUITEM "Go to Tithi &Pravesha Mode Screen",  32888
+    MENUITEM "Go to T&ransit Mode Screen",  32895
+    MENUITEM "Go to Pr&ogressions Mode Screen",  32896
+    MENUITEM "Go to Prasna/&Horary Mode Screen",  33082
+    MENUITEM "Go to &Mundane Mode Screen",  32775
+    MENUITEM "Go to Nisheka/&Aadhana Chakra",  33291
+    MENUITEM SEPARATOR
+    MENUITEM SEPARATOR
+    MENUITEM "Go to the next &lifecycle",  33070
+    MENUITEM "Go to the previous l&ifecycle",  33069
+  }
+  POPUP "&View"
+  {
+    MENUITEM "Navigate &Backward\tAlt+Left",  33104
+    MENUITEM "Navigate &Forward\tAlt+Right",  33105
+    MENUITEM SEPARATOR
+    MENUITEM "Key &Information",  32889
+    MENUITEM "Two &Vargas Together",  32947
+    MENUITEM "&Sarvatobhadra Chakra",  32957
+    MENUITEM "&Kalachakra",  33090
+    MENUITEM "K&ota Chakra",  33021
+    MENUITEM "&Yogas",  33026
+    MENUITEM "&Aspect Table with Relationships",  33379
+    MENUITEM SEPARATOR
+    MENUITEM "&Horoscope Matching Score",  33320
+    MENUITEM SEPARATOR
+    MENUITEM "View jhora.ini file (&preference settings) in notepad",  33292
+    MENUITEM SEPARATOR
+    MENUITEM "&Toolbar",  59392
+    MENUITEM "&Status Bar",  59393
+  }
+  POPUP "&Preferences"
+  {
+    POPUP "Related to &Calculations"
+    {
+      MENUITEM "&Siddhanta (Planetary Model) - Drik vs SSS (Sri Surya Siddhanta)",  33374
+      MENUITEM "&Ayanamsa",  32993
+      MENUITEM SEPARATOR
+      MENUITEM "&Planet Calculation Options",  32937
+      MENUITEM "&Upagraha Calculation Options",  32936
+      MENUITEM "&Divisional Chart Calculation Options",  32935
+      MENUITEM "Nodal E&xaltation && Debilitation Sign Options",  33391
+      MENUITEM "&Chara karaka scheme (7 or 8)",  33162
+      MENUITEM "&Sunrise, sunset && special lagna definitions",  33074
+      MENUITEM "Hora, Kaala && &Weekday Start Options",  33078
+      MENUITEM "Ashtaka&varga Calculation Options",  33157
+      MENUITEM "Va&iseshikamsa Calculation Options",  33166
+      MENUITEM "&Tajaka Calculation Options",  33124
+      MENUITEM "&Tithi Pravesha Calculation Options",  33282
+      MENUITEM "&Lunar calendar options",  33421
+      MENUITEM "&Solar calendar options",  33422
+      MENUITEM "&Mrityu Bhaga Options",  33079
+      MENUITEM "Pus&hkara Bhaga Definition Options",  33392
+      MENUITEM "Arudha &Pada Calculation Options",  33245
+      MENUITEM "&Life cycle length for casting a new chart (countries etc)",  33073
+      MENUITEM SEPARATOR
+      MENUITEM "&Restore Default Calculation Options",  32938
+      MENUITEM "&Set Calculation Options as recommended by author",  33328
+    }
+    POPUP "Related to &Display"
+    {
+      MENUITEM "Chart Style and &Language",  32887
+      MENUITEM "Use of &2 chart styles",  33114
+      POPUP "&Font size adjustment"
+      {
+        MENUITEM "Use &bigger fonts",  33121
+        MENUITEM "Use &smaller fonts",  33122
+        MENUITEM "&Adjust font size",  33118
+      }
+      MENUITEM "&Colors to be used",  33049
+      MENUITEM "&Pages to include in printouts",  32994
+      MENUITEM "&Astrologer's name and address (for printouts)",  33075
+      MENUITEM SEPARATOR
+      MENUITEM "&Save current window sizes for future use",  33289
+      MENUITEM "Switch back to &default window sizes",  33290
+    }
+    MENUITEM "Set Current &Location as Default",  32934
+    MENUITEM SEPARATOR
+    MENUITEM "&Save Preferences",  32900
+    MENUITEM SEPARATOR
+    MENUITEM "&Updates",  33394
+  }
+  POPUP "&Websites"
+  {
+    MENUITEM "\"&Jagannatha Hora\" Software: Official Website",  33303
+    MENUITEM "Jagannatha Hora Discussions: Official &Yahoogroup (jhora)",  33302
+    MENUITEM SEPARATOR
+    MENUITEM "Free Do-It-Yourself short \"&Homam\" manuals, MP3 && video ",  33304
+    MENUITEM "Free Do-It-Yourself short \"&Tarpana\" manuals",  33305
+    MENUITEM "Free MP3 audio and text of &mantras and stotras",  33365
+    MENUITEM "&Vedic-wisdom yahoogroup (spirituality only and NO astrology)",  33307
+    MENUITEM "Samplings of spiritual &writings from vedic-wisdom yahoogroup",  33308
+    MENUITEM "Saraswati &Films (dedicated to spirituality && heritage)",  33306
+    MENUITEM SEPARATOR
+    MENUITEM "Yahoogroup archiving Jyotish writings by &PVR Narasimha Rao",  33312
+    MENUITEM "Some Jyotish &research articles",  33311
+    MENUITEM "Download free MP3 audio of Boston Jyotish &classes",  33314
+    MENUITEM SEPARATOR
+    MENUITEM "Vedic-&astrology yahoogroup for general Jyotish discussions",  33310
+    MENUITEM "\"Sri Jagannath Centre\" organization of Pt Sanjay &Rath",  33309
+    MENUITEM "\"Saptarishis Astrology\" ancient &manuscript download page",  33313
+    MENUITEM "Astro-dienst Atlas &Query",  33315
+    MENUITEM "AstroData&Bank (vast database including birthdata)",  33316
+  }
+  MENUITEM "M&oreMenus",  32828
+  POPUP "&Help"
+  {
+    MENUITEM "&Contents",  57667
+    MENUITEM "&Getting started with this software",  33083
+    MENUITEM SEPARATOR
+    MENUITEM "Show free Vedic astrology &textbook",  33364
+    MENUITEM SEPARATOR
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+129 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Vimsopaka Balas (6, 7, 10, 16 groups)",  33062
+    MENUITEM SEPARATOR
+    MENUITEM "&Amsa Balas or Vaiseshikamsas (6, 7, 10, 16 groups)",  32844
+    MENUITEM SEPARATOR
+    MENUITEM "&Basic Avasthas (age, alertness, mood)",  32897
+    MENUITEM "&Sayanadi Avasthas (activity)",  32898
+    MENUITEM SEPARATOR
+    MENUITEM "&Pancha-vargeeya Bala (Tajaka)",  32932
+    MENUITEM "&Dwadasa-vargeeya Bala (Tajaka)",  32933
+    MENUITEM "&Harsha Bala (Tajaka)",  32931
+    MENUITEM SEPARATOR
+    MENUITEM "Change &varga for avasthas related to alertness and mood",  33046
+    POPUP "&Relationships to be used in avasthas"
+    {
+      MENUITEM "&Permanent",  33044
+      MENUITEM "&Compound",  33045
+    }
+    POPUP "R&elationships in avasthas/vimsopaka are based on"
+    {
+      MENUITEM "&Rasi chart always",  33047
+      MENUITEM "Relevant &varga chart",  33048
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  32978
+  }
+}
+
+136 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+137 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+138 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&When will lagna change in this chart?",  33076
+    MENUITEM "&When will this planet change sign in this chart?",  33160
+    MENUITEM "Planet &longitudes",  32969
+    MENUITEM "Show &ashtakavarga of this chart",  32827
+    MENUITEM "Compressed &Patyayini dasa",  32970
+    MENUITEM SEPARATOR
+    MENUITEM "&Rasi chakra",  32777
+    MENUITEM "&Bhava chakra or Chalit chakra",  33009
+    MENUITEM "&Navamsa chakra",  32778
+    MENUITEM SEPARATOR
+    MENUITEM "Hora (D-2)",  32782
+    MENUITEM "Drekkana (D-3)",  32783
+    MENUITEM "Chaturthamsa (D-4)",  32784
+    MENUITEM "Panchamsa (D-5)",  32785
+    MENUITEM "Shashthamsa (D-6)",  32786
+    MENUITEM "Saptamsa (D-7)",  32787
+    MENUITEM "Ashtamsa (D-8)",  32788
+    MENUITEM "Dasamsa (D-10)",  32789
+    MENUITEM "Rudramsa (D-11)",  32790
+    MENUITEM "Dwadasamsa (D-12)",  32791
+    MENUITEM "Shodasamsa (D-16)",  32792
+    MENUITEM "Vimsamsa (D-20)",  32793
+    MENUITEM "Siddhamsa (D-24)",  32794
+    MENUITEM "Nakshatramsa (D-27)",  32795
+    MENUITEM "Trimsamsa (D-30)",  32796
+    POPUP "Higher divisions"
+    {
+      MENUITEM "Khavedamsa (D-40)",  32797
+      MENUITEM "Akshavedamsa (D-45)",  32798
+      MENUITEM "Shashtyamsa (D-60)",  32799
+      MENUITEM SEPARATOR
+      MENUITEM "Navanavamsa (D-81)",  33239
+      MENUITEM "Ashtottaramsa (D-108)",  32800
+      MENUITEM "Dwadasamsa-Dwadasamsa (D-144)",  33063
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "Planets in &marana karaka sthana",  33113
+    POPUP "R&elationships"
+    {
+      MENUITEM "&Permanent relationships of this planet",  32944
+      MENUITEM "&Temporary relationships of this planet",  32945
+      MENUITEM "&Compound relationships of this planet",  32946
+    }
+    POPUP "&Highlight rasi(s)"
+    {
+      MENUITEM "having &argala on this rasi",  32811
+      MENUITEM "having &virodhargala on this rasi",  32812
+      MENUITEM SEPARATOR
+      MENUITEM "&aspected by this planet (graha drishti)",  32808
+      MENUITEM "aspected by this planet (&rasi drishti)",  32819
+      MENUITEM "aspected by this rasi (&rasi drishti)",  32809
+      MENUITEM SEPARATOR
+      MENUITEM "&owned by this planet",  32810
+      MENUITEM "which is &moolatrikona of this planet",  32815
+      MENUITEM "where this planet is &exalted",  32816
+      MENUITEM "where this planet is &debilitated",  32817
+    }
+    MENUITEM "&Aspect table with relationships",  33387
+    MENUITEM SEPARATOR
+    POPUP "&Copy chart"
+    {
+      MENUITEM "as &text to clipboard (current chart style)",  32985
+      MENUITEM "as text to clipboard (south-north-east styles)",  32992
+      MENUITEM SEPARATOR
+      MENUITEM "as &bitmap (as it is on the screen now)",  32986
+      MENUITEM "as bitmap (south-north styles)",  32987
+      MENUITEM SEPARATOR
+      MENUITEM "as a 300 dpi &bitmap (as it is on the screen now)",  33041
+      MENUITEM "as a 300 dpi bitmap for books (south-north styles)",  33042
+    }
+    MENUITEM SEPARATOR
+    POPUP "Choose a view (which bodies to show)"
+    {
+      MENUITEM "Standard view",  32803
+      MENUITEM "&Upagraha view",  32805
+      MENUITEM "&Graha arudha view",  32806
+      MENUITEM "&Dual graha arudha view",  33081
+      MENUITEM "&Chandra arudha view (from Moon)",  33107
+      MENUITEM "&Surya arudha view (from Sun)",  33108
+      MENUITEM "&Varnada view",  32807
+      MENUITEM "&Chara Karaka view",  32894
+      MENUITEM "&Special lagna view",  33052
+      MENUITEM SEPARATOR
+      POPUP "Optional bodies in standard view"
+      {
+        MENUITEM "Nodes (Rahu and Ketu)",  33053
+        MENUITEM "Uranus, Neptune and Pluto",  33054
+        MENUITEM "Arudha Lagna",  33055
+        MENUITEM "Other Arudhas",  33056
+        MENUITEM "Hora Lagna",  33057
+        MENUITEM "Ghati Lagna (Ghatika Lagna)",  33058
+        MENUITEM "Sree Lagna",  33059
+        MENUITEM "Maandi",  33060
+        MENUITEM "Gulika",  33061
+      }
+    }
+    POPUP "&Chart display mode"
+    {
+      MENUITEM "&Automatic (Natal, Tajaka etc)",  32801
+      MENUITEM "&Natal chart only",  32802
+    }
+  }
+}
+
+139 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+140 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Shadbala Summary",  32904
+    MENUITEM "Shadbala &Break-up",  32913
+    MENUITEM SEPARATOR
+    MENUITEM "S&thana Bala",  32907
+    MENUITEM "&Kaala Bala",  32908
+    MENUITEM "&DigBala",  32909
+    MENUITEM "&Cheshta Bala",  32910
+    MENUITEM "D&rigBala",  32911
+    MENUITEM "&Naisargika Bala",  32912
+    MENUITEM SEPARATOR
+    MENUITEM "&Bhava balas",  32905
+    MENUITEM "&Ishta-Kashta Phala",  32906
+    MENUITEM "&Rashmis && Ishta-Kashta Phala of Parasara",  33317
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  32977
+  }
+}
+
+141 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Select &bodies to be shown",  32930
+    MENUITEM SEPARATOR
+    MENUITEM "&Navamsa",  32915
+    MENUITEM SEPARATOR
+    MENUITEM "Hora (D-2)",  32916
+    MENUITEM "Drekkana (D-3)",  32917
+    MENUITEM "Chaturthamsa (D-4)",  32918
+    MENUITEM "Saptamsa (D-7)",  32919
+    MENUITEM "Dasamsa (D-10)",  32920
+    MENUITEM "Dwadasamsa (D-12)",  32921
+    MENUITEM "Shodasamsa (D-16)",  32922
+    MENUITEM "Vimsamsa (D-20)",  32923
+    MENUITEM "Siddhamsa (D-24)",  32924
+    MENUITEM "Nakshatramsa (D-27)",  32925
+    MENUITEM "Trimsamsa (D-30)",  32926
+    MENUITEM SEPARATOR
+    MENUITEM "Khavedamsa (D-40)",  32927
+    MENUITEM "Akshavedamsa (D-45)",  32928
+    MENUITEM "Shashtyamsa (D-60)",  32929
+    MENUITEM "Nadyamsa (D-150)",  33064
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  32976
+  }
+}
+
+142 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+143 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Standard (tara, murthi, vedha)",  32948
+    MENUITEM "Natal &reference to use",  33111
+    MENUITEM SEPARATOR
+    MENUITEM "&Ashtakavarga related",  32950
+    MENUITEM "&Natal varga for ashtakavarga",  32954
+    MENUITEM "&Transit varga for ashtakavarga",  32955
+    MENUITEM SEPARATOR
+    MENUITEM "Aspects on special &nakshatras",  32953
+    MENUITEM "Aspects on special &nakshatras (lagna)",  33213
+    MENUITEM "Transits in s&pecial nakshatras",  32951
+    MENUITEM "Transits in s&pecial nakshatras (lagna)",  33212
+    MENUITEM SEPARATOR
+    MENUITEM "&Latta (planetary kick)",  32952
+    MENUITEM "An&ga graha transits",  33214
+    MENUITEM SEPARATOR
+    MENUITEM "&Houses from lagna && Moon",  32949
+    MENUITEM SEPARATOR
+    MENUITEM "&Change the transit date && time",  32956
+    MENUITEM "&Copy to clipboard",  32979
+  }
+}
+
+144 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+145 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Each &rasi is a house",  32995
+    MENUITEM "&Equal houses (30 deg each)",  33001
+    MENUITEM "&Equal houses based on nakshatra padas (9 padas each)",  33129
+    MENUITEM "&SSS house system (Sri Surya Siddhanta)",  33388
+    MENUITEM "&Porphyry houses (Sripathi)",  32998
+    MENUITEM "P&lacidus houses (KP/Krishnamoorthy)",  32997
+    MENUITEM SEPARATOR
+    MENUITEM "&Koch houses",  32996
+    MENUITEM "Re&giomontanus houses",  32999
+    MENUITEM "&Campanus houses",  33000
+    MENUITEM "A&xial rotation system houses",  33005
+    MENUITEM "P&olich/Page (topocentric system) houses",  33007
+    MENUITEM "&Alcabitus houses",  33008
+    MENUITEM SEPARATOR
+    MENUITEM "Choose the reference longitude for finding houses (lagna or Moon etc)",  33248
+    MENUITEM SEPARATOR
+    MENUITEM "Ascendant (or the chosen reference) is the middle of first house",  33003
+    MENUITEM "Ascendant (or the chosen reference) is the start of first house",  33004
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  33010
+  }
+}
+
+146 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Nakshatra and sub &lords of each planet (upto 5 levels of subs)",  33011
+    MENUITEM SEPARATOR
+    MENUITEM "&Planets occupying each planet's &nakshatra",  33012
+    MENUITEM "&Planets occupying each planet's &sub",  33014
+    MENUITEM "&Planets occupying each planet's &prati-sub (2nd level)",  33015
+    MENUITEM "&Planets occupying each planet's &sookshma-sub (3rd level)",  33016
+    MENUITEM "&Planets occupying each planet's p&raana-sub (4th level)",  33017
+    MENUITEM "&Planets occupying each planet's &deha-sub (5th level)",  33018
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  33013
+  }
+}
+
+147 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "View transits on this date",  33020
+    MENUITEM "Change the &base nakshatra",  33127
+  }
+}
+
+148 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+149 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Select a &varga (divisional chart)",  33037
+    MENUITEM SEPARATOR
+    MENUITEM "&All yogas",  33027
+    MENUITEM "&Pancha maha purusha yogas",  33028
+    MENUITEM "&Solar yogas",  33029
+    MENUITEM "&Lunar yogas",  33030
+    MENUITEM "&Naabhasa yogas",  33031
+    MENUITEM "&Raja yogas",  33032
+    MENUITEM "Ra&ja sambandha yogas",  33033
+    MENUITEM "&Dhana yogas",  33036
+    MENUITEM "Dar&idra yogas",  33034
+    MENUITEM "&Parivraja yogas",  33035
+    MENUITEM "&Other popular yogas",  33038
+    MENUITEM SEPARATOR
+    MENUITEM "Just show a &list of supported of yogas (toggle)",  33077
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  32975
+  }
+}
+
+150 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Copy monthly panchanga in JD format",  33086
+    MENUITEM "&Copy planetary co-ordinates in this chart in JD format",  33089
+    MENUITEM "&Copy monthly ephemeris in JD format (5:30 am)",  33087
+    MENUITEM "&Copy monthly planetary movements (in JD format)",  33088
+    MENUITEM "&Copy monthly panchanga (DP format)",  33420
+    MENUITEM "&Copy monthly panchanga",  33085
+    MENUITEM SEPARATOR
+    MENUITEM "&Print window",  33084
+  }
+}
+
+151 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+152 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Show &Planets",  33091
+    MENUITEM "Show &Yogini and Mrityu",  33094
+    MENUITEM "Show &Trisphuta etc",  33092
+    MENUITEM "Show &Upagrahas",  33095
+    MENUITEM "Show Special &Lagnas",  33096
+    MENUITEM "Show &Sahamas",  33093
+    MENUITEM SEPARATOR
+    MENUITEM "&Base planet and division",  33255
+    MENUITEM "&Divisional chart to be used for planets",  33254
+    MENUITEM SEPARATOR
+    MENUITEM "Fully &customize base nakshatra",  33126
+  }
+}
+
+153 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&When will lagna change in this chart?",  33076
+    MENUITEM "Show &ashtakavarga of this chart",  32827
+    MENUITEM SEPARATOR
+    MENUITEM "&Rasi chakra",  32777
+    MENUITEM "&Bhava chakra or Chalit chakra",  33009
+    MENUITEM "&Navamsa chakra",  32778
+    MENUITEM SEPARATOR
+    MENUITEM "Hora (D-2)",  32782
+    MENUITEM "Drekkana (D-3)",  32783
+    MENUITEM "Chaturthamsa (D-4)",  32784
+    MENUITEM "Panchamsa (D-5)",  32785
+    MENUITEM "Shashthamsa (D-6)",  32786
+    MENUITEM "Saptamsa (D-7)",  32787
+    MENUITEM "Ashtamsa (D-8)",  32788
+    MENUITEM "Dasamsa (D-10)",  32789
+    MENUITEM "Rudramsa (D-11)",  32790
+    MENUITEM "Dwadasamsa (D-12)",  32791
+    MENUITEM "Shodasamsa (D-16)",  32792
+    MENUITEM "Vimsamsa (D-20)",  32793
+    MENUITEM "Siddhamsa (D-24)",  32794
+    MENUITEM "Nakshatramsa (D-27)",  32795
+    MENUITEM "Trimsamsa (D-30)",  32796
+    POPUP "Higher divisions"
+    {
+      MENUITEM "Khavedamsa (D-40)",  32797
+      MENUITEM "Akshavedamsa (D-45)",  32798
+      MENUITEM "Shashtyamsa (D-60)",  32799
+      MENUITEM SEPARATOR
+      MENUITEM "Navanavamsa (D-81)",  33239
+      MENUITEM "Ashtottaramsa (D-108)",  32800
+      MENUITEM "Dwadasamsa-Dwadasamsa (D-144)",  33063
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "Planets in &marana karaka sthana",  33113
+    POPUP "R&elationships"
+    {
+      MENUITEM "&Permanent relationships of this planet",  32944
+      MENUITEM "&Temporary relationships of this planet",  32945
+      MENUITEM "&Compound relationships of this planet",  32946
+    }
+    POPUP "&Highlight rasi(s)"
+    {
+      MENUITEM "having &argala on this rasi",  32811
+      MENUITEM "having &virodhargala on this rasi",  32812
+      MENUITEM SEPARATOR
+      MENUITEM "&aspected by this planet (graha drishti)",  32808
+      MENUITEM "aspected by this planet (&rasi drishti)",  32819
+      MENUITEM "aspected by this rasi (&rasi drishti)",  32809
+      MENUITEM SEPARATOR
+      MENUITEM "&owned by this planet",  32810
+      MENUITEM "which is &moolatrikona of this planet",  32815
+      MENUITEM "where this planet is &exalted",  32816
+      MENUITEM "where this planet is &debilitated",  32817
+    }
+    MENUITEM SEPARATOR
+    POPUP "&Copy chart"
+    {
+      MENUITEM "as &text to clipboard (current chart style)",  32985
+      MENUITEM "as text to clipboard (south-north-east styles)",  32992
+      MENUITEM SEPARATOR
+      MENUITEM "as &bitmap (as it is on the screen now)",  32986
+      MENUITEM "as bitmap (south-north styles)",  32987
+      MENUITEM SEPARATOR
+      MENUITEM "as a 300 dpi &bitmap (as it is on the screen now)",  33041
+      MENUITEM "as a 300 dpi bitmap for books (south-north styles)",  33042
+    }
+    MENUITEM SEPARATOR
+    POPUP "Choose a view (which bodies to show)"
+    {
+      MENUITEM "Standard view",  32803
+      MENUITEM "&Upagraha view",  32805
+      MENUITEM "&Graha arudha view",  32806
+      MENUITEM "&Dual graha arudha view",  33081
+      MENUITEM "&Chandra arudha view (from Moon)",  33107
+      MENUITEM "&Surya arudha view (from Sun)",  33108
+      MENUITEM "&Varnada view",  32807
+      MENUITEM "&Chara Karaka view",  32894
+      MENUITEM "&Special lagna view",  33052
+      MENUITEM SEPARATOR
+      POPUP "Optional bodies in standard view"
+      {
+        MENUITEM "Nodes (Rahu and Ketu)",  33053
+        MENUITEM "Uranus, Neptune and Pluto",  33054
+        MENUITEM "Arudha Lagna",  33055
+        MENUITEM "Other Arudhas",  33056
+        MENUITEM "Hora Lagna",  33057
+        MENUITEM "Ghati Lagna (Ghatika Lagna)",  33058
+        MENUITEM "Sree Lagna",  33059
+        MENUITEM "Maandi",  33060
+        MENUITEM "Gulika",  33061
+      }
+    }
+    POPUP "&Chart display mode"
+    {
+      MENUITEM "&Automatic (Natal, Tajaka etc)",  32801
+      MENUITEM "&Natal chart only",  32802
+    }
+  }
+}
+
+154 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+155 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Janma nakshatra (Moonstar)",  1
+    MENUITEM "&Utpanna nakshatra (5th from Moonstar)",  33140
+    MENUITEM "&Kshema nakshatra (4th from Moonstar)",  33139
+    MENUITEM "&Aadhaana nakshatra (8th from Moonstar)",  33138
+    MENUITEM "&Lagna nakshatra",  33137
+    MENUITEM "&Mandi nakshatra",  33136
+    MENUITEM "&Gulika nakshatra",  33135
+    MENUITEM "&Trisphuta (sookshma) nakshatra",  33134
+    MENUITEM "&Sun's nakshatra",  33161
+    MENUITEM SEPARATOR
+    MENUITEM "&Sign containing the nakshatra pada is the first house",  33131
+    MENUITEM "&Pada and 4 padas on either side form the first house",  33132
+    MENUITEM SEPARATOR
+    MENUITEM "&Copy to clipboard",  33141
+    MENUITEM SEPARATOR
+    MENUITEM "&Accept this seed and cast Vimsottari dasa",  33142
+  }
+}
+
+156 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Show All &Graha Balas",  33169
+    MENUITEM "Show &Bhava Balas",  33170
+    MENUITEM "Show &Shadbala breakup",  33172
+    MENUITEM "Show &Vimsopaka Bala in four varga schemes",  33175
+    MENUITEM "Show Va&iseshikamsas in four varga schemes",  33174
+    MENUITEM "Show Rashmis and Ishta phala of &Parasara",  33318
+    MENUITEM SEPARATOR
+    MENUITEM "Change the &varga used in ashtakavarga",  33171
+  }
+}
+
+157 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Show Transit &Calendar",  33184
+    MENUITEM "Show &Legend (explanation of symbols)",  33185
+  }
+}
+
+158 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+159 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Consider &1 planet (including upagrahas)",  33215
+    MENUITEM "Consider 2 planets (no &upagrahas)",  33230
+    MENUITEM "Consider &2 planets (including upagrahas)",  33216
+    MENUITEM "Consider &3 planets (no upagrahas)",  33231
+    MENUITEM "Consider &4 planets (no upagrahas)",  33232
+    MENUITEM "Consider &5 planets (no upagrahas)",  33233
+    POPUP "Add this &lagna to planet(s)"
+    {
+      MENUITEM "&None",  33217
+      MENUITEM "Normal &lagna",  33218
+      MENUITEM "&Hora lagna",  33219
+      MENUITEM "&Ghati lagna",  33220
+      MENUITEM "&Bhava lagna",  33221
+      MENUITEM "&Sree lagna",  33222
+      MENUITEM "&Indu lagna",  33226
+      MENUITEM "&Pranapada lagna",  33223
+      MENUITEM "&Vighati lagna",  33224
+    }
+    MENUITEM SEPARATOR
+    MENUITEM "&Varga to be used",  33225
+    POPUP "&Method used in vargas"
+    {
+      MENUITEM "&Find longitudes in divisions",  33228
+      MENUITEM "&Count signs in divisions",  33229
+    }
+    MENUITEM "Use only one &cycle in compressed/annual charts",  33234
+    MENUITEM SEPARATOR
+    MENUITEM "What is all this?",  33246
+    MENUITEM SEPARATOR
+    MENUITEM "C&opy to clipboard",  33227
+  }
+}
+
+160 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
+161 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Copy to clipboard",  32974
+  }
+}
+
+162 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "&Copy to clipboard",  33366
+  }
+}
+
+163 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "_POPUP_"
+  {
+    MENUITEM "Select varga (divisional chart)",  33380
+    MENUITEM "Select reference for houses",  33381
+    POPUP "Full aspect value"
+    {
+      MENUITEM "&60",  33382
+      MENUITEM "&100",  33383
+    }
+    MENUITEM SEPARATOR
+    POPUP "Aspects of Mars, Jupiter and Saturn"
+    {
+      MENUITEM "As per Parasara's teachings",  33385
+      MENUITEM "As per Dr Raman's teachings",  33386
+    }
+  }
+}
+
+164 MENU
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+{
+  POPUP "&Help"
+  {
+    MENUITEM "&About Jagannatha Hora",  57664
+  }
+}
+
